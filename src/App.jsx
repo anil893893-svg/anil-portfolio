@@ -71,7 +71,7 @@ export default function App(){
  return <>
  <a className="skip" href="#main">Skip to content</a>
  <header className="site-header"><div className="nav-wrap">
-  <a className="wordmark" href="#home" onClick={()=>setMenu(false)}><span className="identity">as<span>.</span></span><span>Anil Sharma<small>HEALTHCARE GROWTH</small></span></a>
+  <a className="wordmark" href="#home" onClick={()=>setMenu(false)}><span>Anil Sharma<small>HEALTHCARE GROWTH</small></span></a>
   <nav className={menu?'nav-links open':'nav-links'} aria-label="Primary navigation">{nav.map(([name,id])=><a key={id} href={'#'+id} onClick={()=>setMenu(false)}>{name}</a>)}</nav>
   <div className="nav-actions"><button type="button" className="theme" aria-label={theme==='dark'?'Switch to light mode':'Switch to dark mode'} onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?'☀':'☾'}</button><a href={whatsappUrl} className="button nav-contact" target="_blank" rel="noreferrer" aria-label="Let's talk on WhatsApp" onClick={()=>setMenu(false)}><span className="wa-symbol" aria-hidden="true">☎</span><span className="nav-contact-text">Let's talk</span><span className="nav-contact-arrow" aria-hidden="true">↗</span></a><button className="menu-toggle" type="button" aria-label={menu?'Close navigation':'Open navigation'} aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?'×':'☰'}</button></div>
  </div></header>
